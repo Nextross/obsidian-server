@@ -1,16 +1,11 @@
 <!--
   README skeleton. Replace:
     - Nextross            → your GitHub user/org
-    - obsidian-server  → final project name (banner: python3 tools/gen_banner.py docs "new-name")
-    - obsidiand        → final binary name
     - every "TBD" / TODO once CI produces real numbers
 -->
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
-    <img alt="obsidian-server – distroless, rootless drop-in replacement for itzg/minecraft-server" src="docs/banner-light.svg" width="900">
-  </picture>
+  <img alt="Hardened Minecraft Server – distroless, rootless drop-in replacement for itzg/minecraft-server" src="docs/logo.png" width="466">
 </p>
 
 <p align="center">
@@ -19,8 +14,8 @@
 </p>
 
 <p align="center">
-  <!--<a href="https://github.com/Nextross/obsidian-server/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Nextross/obsidian-server/actions/workflows/ci.yml/badge.svg"></a>-->
-  <a href="https://github.com/Nextross/obsidian-server/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Nextross/obsidian-server?sort=semver"></a>
+  <!--<a href="https://github.com/Nextross/hardened-minecraft-server/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Nextross/hardened-minecraft-server/actions/workflows/ci.yml/badge.svg"></a>-->
+  <a href="https://github.com/Nextross/hardened-minecraft-server/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Nextross/hardened-minecraft-server?sort=semver"></a>
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
   <!-- TODO: generate from the Grype/Trivy job, e.g. a JSON endpoint for shields.io -->
   <img alt="CVEs" src="https://img.shields.io/badge/CVEs-TBD-lightgrey">
@@ -42,9 +37,9 @@ The container starts as root and then switches to an unprivileged user.
 
 Convenient, but if a vulnerable server or plugin is exploited, an attacker lands in a container  with everything needed to download and run further code.
 
-`obsidian-server` keeps the same user-facing configuration, but replaces the Bash entrypoint with a single static Go binary and ships nothing else but a Java runtime:
+`hardened-minecraft-server` keeps the same user-facing configuration, but replaces the Bash entrypoint with a single static Go binary and ships nothing else but a Java runtime:
 
-|                                        | `itzg/minecraft-server` (`latest`) | `obsidian-server` |
+|                                        | `itzg/minecraft-server` (`latest`) | `hardened-minecraft-server` |
 |----------------------------------------|:----------------------------------:|:-----------------:|
 | Base                                   | Ubuntu 24.04                       | Wolfi, distroless |
 | Packages in image                      | 317                                | TBD               |
@@ -58,7 +53,7 @@ Convenient, but if a vulnerable server or plugin is exploited, an attacker lands
 | Signed image + SBOM                    | TBD                                | ✅                |
 
 <sub><code>itzg/minecraft-server</code> values measured on <code>itzg/minecraft-server:latest</code> (2027-01-01) – see
-<a href="docs/benchmarks.md">docs/benchmarks.md</a> (TODO). <code>obsidian-server</code> values are design targets
+<a href="docs/benchmarks.md">docs/benchmarks.md</a> (TODO). <code>hardened-minecraft-server</code> values are design targets
 until they are verified by CI on every release.</sub>
 
 ## Migrating from itzg
@@ -69,7 +64,7 @@ For supported features, it's a one-line change:
  services:
    mc:
 -    image: itzg/minecraft-server
-+    image: ghcr.io/Nextross/obsidian-server
++    image: ghcr.io/Nextross/hardened-minecraft-server
      environment:
        EULA: "TRUE"
        TYPE: PAPER
@@ -79,7 +74,7 @@ Existing `/data` volumes are reused as-is (UID/GID `1000`).
 Unsure whether your setup is supported? Run:
 
 ```bash
-docker run --rm --env-file .env ghcr.io/Nextross/obsidian-server obsidiand check
+docker run --rm --env-file .env ghcr.io/Nextross/hardened-minecraft-server hmsd check
 ```
 
 <!-- TODO: record with VHS (https://github.com/charmbracelet/vhs): tools/demo.tape → docs/demo.gif
@@ -93,7 +88,7 @@ docker run --rm --env-file .env ghcr.io/Nextross/obsidian-server obsidiand check
 # compose.yaml
 services:
   mc:
-    image: ghcr.io/Nextross/obsidian-server:java21
+    image: ghcr.io/Nextross/hardened-minecraft-server:java21
     ports:
       - "25565:25565"
     environment:
@@ -111,7 +106,7 @@ services:
     tmpfs: ["/tmp:rw,exec,size=256m"]
     stop_grace_period: 90s
     healthcheck:
-      test: ["CMD", "/usr/bin/obsidiand", "health"]
+      test: ["CMD", "/usr/bin/hmsd", "health"]
       start_period: 2m
 ```
 
@@ -131,7 +126,7 @@ docker compose up -d
 
 ### Beyond itzg
 
-- `obsidiand plan` – dry run: shows exactly what will be downloaded and how the server will be launched
+- `hmsd plan` – dry run: shows exactly what will be downloaded and how the server will be launched
 - Strict validation – typos like `MODRINT_PROJECTS` are reported instead of silently ignored
 - Offline restarts from cache, Prometheus metrics <!-- TODO -->
 
@@ -144,7 +139,7 @@ docker compose up -d
 | `java17`             | 17   | amd64, arm64   |
 | `java8`              | 8    | amd64, arm64   |
 
-Pin a digest for reproducible deployments: `ghcr.io/Nextross/obsidian-server:java21@sha256:…`
+Pin a digest for reproducible deployments: `ghcr.io/Nextross/hardened-minecraft-server:java21@sha256:…`
 
 ## Compatibility with itzg/minecraft-server
 
@@ -190,7 +185,7 @@ podman run -d --name mc -p 25565:25565 \
   -e EULA=TRUE -e TYPE=PAPER \
   -v ./data:/data:Z,U \
   --read-only --cap-drop=all --security-opt no-new-privileges \
-  ghcr.io/Nextross/obsidian-server:java21
+  ghcr.io/Nextross/hardened-minecraft-server:java21
 ```
 
 A [Quadlet example](examples/podman/minecraft.container) is included. <!-- TODO -->
@@ -207,7 +202,7 @@ securityContext:
   seccompProfile: { type: RuntimeDefault }
 containers:
   - name: mc
-    image: ghcr.io/Nextross/obsidian-server:java21
+    image: ghcr.io/Nextross/hardened-minecraft-server:java21
     securityContext:
       allowPrivilegeEscalation: false
       readOnlyRootFilesystem: true
@@ -220,20 +215,20 @@ containers:
 flowchart LR
   env["ENV / config"] --> d
   subgraph C["container · distroless · nonroot · read-only"]
-    d["obsidiand<br/>(Go, PID 1)"] -->|"setup: download, configure"| data[("/data")]
+    d["hmsd<br/>(Go, PID 1)"] -->|"setup: download, configure"| data[("/data")]
     d -->|"spawn + supervise"| java["Java<br/>Minecraft server"]
   end
   d -. "health · RCON · console" .- you(("you"))
 ```
 
 The image contains a Java runtime (built with [apko](https://github.com/chainguard-dev/apko) from
-[Wolfi](https://github.com/wolfi-dev) packages), CA certificates, timezone data and `obsidiand` – nothing else.
+[Wolfi](https://github.com/wolfi-dev) packages), CA certificates, timezone data and `hmsd` – nothing else.
 
 ## Verifying the image
 
 ```bash
-cosign verify ghcr.io/Nextross/obsidian-server:java21 \
-  --certificate-identity-regexp 'https://github.com/Nextross/obsidian-server/' \
+cosign verify ghcr.io/Nextross/hardened-minecraft-server:java21 \
+  --certificate-identity-regexp 'https://github.com/Nextross/hardened-minecraft-server/' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
 
@@ -250,9 +245,6 @@ This project is heavily inspired by – and aims to stay compatible with –
 [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) by Geoff Bourne
 and its contributors. Parts of the test suite and property mappings are derived from it
 under the Apache License 2.0; see [NOTICE](NOTICE).
-
-The banner uses the [Monocraft](https://github.com/IdreesInc/Monocraft) font by Idrees Hassan
-(SIL Open Font License 1.1).
 
 ## License
 
