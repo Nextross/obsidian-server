@@ -1,0 +1,649 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="obsidian-server – distroless, rootless Minecraft server container image" version="1.1" id="svg835">
+  <title id="title1">obsidian-server</title>
+  <defs id="defs4">
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="600" gradientTransform="scale(2,0.5)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d1117" id="stop1" />
+      <stop offset="1" stop-color="#1a1430" id="stop2" />
+    </linearGradient>
+    <radialGradient id="halo" cx="286.85486" cy="286.41772" r="250.99802" gradientTransform="matrix(2.1353124,0.00542031,1.6434721e-4,0.60057462,-12.571833,-23.650608)" fx="286.85486" fy="286.41772" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a371f7" stop-opacity="0.22" id="stop3" />
+      <stop offset="1" stop-color="#a371f7" stop-opacity="0" id="stop4" />
+    </radialGradient>
+    <filter id="blur" x="-0.0080898876" y="-0.10285714" width="1.0161798" height="1.2057143">
+      <feGaussianBlur stdDeviation="3" id="feGaussianBlur4" />
+    </filter>
+  </defs>
+  <style id="style4">.p{animation:drift 8s ease-in-out infinite}.p:nth-of-type(2n){animation-duration:6.5s}.p:nth-of-type(3n){animation-duration:9.5s}.p:nth-of-type(5n){animation-duration:11s}.p:nth-of-type(4n+1){animation-delay:-2s}.p:nth-of-type(4n+2){animation-delay:-4.5s}.p:nth-of-type(4n+3){animation-delay:-6.5s}.p:nth-of-type(7n){animation-delay:-3.3s}@keyframes drift{0%,100%{transform:translateY(0);opacity:1}50%{transform:translateY(-10px);opacity:.35}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)" id="rect4" x="0" y="0" style="fill:url(#bg)" />
+  <ellipse cx="600" cy="150" rx="600" ry="150" fill="url(#halo)" id="ellipse4" style="fill:url(#halo);stroke-width:1.68222" />
+  <g class="p" id="g9">
+    <g fill="#d2a8ff" opacity="0.32" id="g8">
+      <rect x="538.79999" y="160" width="6" height="6" id="rect5" />
+      <rect x="544.79999" y="160" width="6" height="6" id="rect6" />
+      <rect x="538.79999" y="166" width="6" height="6" id="rect7" />
+      <rect x="544.79999" y="166" width="6" height="6" id="rect8" />
+    </g>
+  </g>
+  <g class="p" id="g11">
+    <g fill="#6e40c9" opacity="0.44" id="g10">
+      <rect x="748.70001" y="226.5" width="4" height="4" id="rect9" />
+    </g>
+  </g>
+  <g class="p" id="g15">
+    <g fill="#6e40c9" opacity="0.74" id="g14">
+      <rect x="65.599998" y="270.20001" width="6" height="6" id="rect11" />
+      <rect x="59.599998" y="276.20001" width="6" height="6" id="rect12" />
+      <rect x="71.599998" y="276.20001" width="6" height="6" id="rect13" />
+      <rect x="65.599998" y="282.20001" width="6" height="6" id="rect14" />
+    </g>
+  </g>
+  <g class="p" id="g17">
+    <g fill="#8957e5" opacity="0.82" id="g16">
+      <rect x="87.599998" y="65.5" width="3" height="3" id="rect15" />
+    </g>
+  </g>
+  <g class="p" id="g25">
+    <g fill="#d2a8ff" opacity="0.54" id="g24">
+      <rect x="1175.3" y="272.79999" width="4" height="4" id="rect17" />
+      <rect x="1175.3" y="276.79999" width="4" height="4" id="rect18" />
+      <rect x="1167.3" y="280.79999" width="4" height="4" id="rect19" />
+      <rect x="1171.3" y="280.79999" width="4" height="4" id="rect20" />
+      <rect x="1179.3" y="280.79999" width="4" height="4" id="rect21" />
+      <rect x="1183.3" y="280.79999" width="4" height="4" id="rect22" />
+      <rect x="1175.3" y="284.79999" width="4" height="4" id="rect23" />
+      <rect x="1175.3" y="288.79999" width="4" height="4" id="rect24" />
+    </g>
+  </g>
+  <g class="p" id="g27">
+    <g fill="#a371f7" opacity="0.58" id="g26">
+      <rect x="671.20001" y="42.900002" width="4" height="4" id="rect25" />
+    </g>
+  </g>
+  <g class="p" id="g31">
+    <g fill="#6e40c9" opacity="0.6" id="g30">
+      <rect x="258.29999" y="255" width="5" height="5" id="rect27" />
+      <rect x="263.29999" y="255" width="5" height="5" id="rect28" />
+      <rect x="258.29999" y="260" width="5" height="5" id="rect29" />
+      <rect x="263.29999" y="260" width="5" height="5" id="rect30" />
+    </g>
+  </g>
+  <g class="p" id="g33">
+    <g fill="#a371f7" opacity="0.8" id="g32">
+      <rect x="330.39999" y="36.900002" width="5" height="5" id="rect31" />
+    </g>
+  </g>
+  <g class="p" id="g37">
+    <g fill="#6e40c9" opacity="0.46" id="g36">
+      <rect x="26.700001" y="134.60001" width="6" height="6" id="rect33" />
+      <rect x="32.700001" y="134.60001" width="6" height="6" id="rect34" />
+      <rect x="26.700001" y="140.60001" width="6" height="6" id="rect35" />
+      <rect x="32.700001" y="140.60001" width="6" height="6" id="rect36" />
+    </g>
+  </g>
+  <g class="p" id="g39">
+    <g fill="#a371f7" opacity="0.94" id="g38">
+      <rect x="169.39999" y="186" width="5" height="5" id="rect37" />
+    </g>
+  </g>
+  <g class="p" id="g41">
+    <g fill="#6e40c9" opacity="0.35" id="g40">
+      <rect x="949.5" y="95" width="5" height="5" id="rect39" />
+    </g>
+  </g>
+  <g class="p" id="g43">
+    <g fill="#8957e5" opacity="0.55" id="g42">
+      <rect x="1164.6" y="70.099998" width="6" height="6" id="rect41" />
+    </g>
+  </g>
+  <g class="p" id="g45">
+    <g fill="#6e40c9" opacity="0.64" id="g44">
+      <rect x="444.70001" y="179.7" width="6" height="6" id="rect43" />
+    </g>
+  </g>
+  <g class="p" id="g49">
+    <g fill="#e2c5ff" opacity="0.49" id="g48">
+      <rect x="71" y="41.200001" width="4" height="4" id="rect45" />
+      <rect x="75" y="41.200001" width="4" height="4" id="rect46" />
+      <rect x="71" y="45.200001" width="4" height="4" id="rect47" />
+      <rect x="75" y="45.200001" width="4" height="4" id="rect48" />
+    </g>
+  </g>
+  <g class="p" id="g51">
+    <g fill="#6e40c9" opacity="0.74" id="g50">
+      <rect x="852.59998" y="31.4" width="6" height="6" id="rect49" />
+    </g>
+  </g>
+  <g class="p" id="g53">
+    <g fill="#d2a8ff" opacity="0.6" id="g52">
+      <rect x="1082.1" y="68.699997" width="4" height="4" id="rect51" />
+    </g>
+  </g>
+  <g class="p" id="g57">
+    <g fill="#d2a8ff" opacity="0.7" id="g56">
+      <rect x="437.10001" y="245.8" width="6" height="6" id="rect53" />
+      <rect x="431.10001" y="251.8" width="6" height="6" id="rect54" />
+      <rect x="443.10001" y="251.8" width="6" height="6" id="rect55" />
+      <rect x="437.10001" y="257.79999" width="6" height="6" id="rect56" />
+    </g>
+  </g>
+  <g class="p" id="g59">
+    <g fill="#8957e5" opacity="0.79" id="g58">
+      <rect x="57.400002" y="174.89999" width="3" height="3" id="rect57" />
+    </g>
+  </g>
+  <g class="p" id="g61">
+    <g fill="#e2c5ff" opacity="0.56" id="g60">
+      <rect x="1104" y="211.60001" width="4" height="4" id="rect59" />
+    </g>
+  </g>
+  <g class="p" id="g65">
+    <g fill="#e2c5ff" opacity="0.36" id="g64">
+      <rect x="500.89999" y="218.89999" width="6" height="6" id="rect61" />
+      <rect x="494.89999" y="224.89999" width="6" height="6" id="rect62" />
+      <rect x="506.89999" y="224.89999" width="6" height="6" id="rect63" />
+      <rect x="500.89999" y="230.89999" width="6" height="6" id="rect64" />
+    </g>
+  </g>
+  <g class="p" id="g67">
+    <g fill="#8957e5" opacity="0.88" id="g66">
+      <rect x="101.8" y="38.299999" width="4" height="4" id="rect65" />
+    </g>
+  </g>
+  <g class="p" id="g69">
+    <g fill="#6e40c9" opacity="0.16" id="g68">
+      <rect x="690.90002" y="131.10001" width="6" height="6" id="rect67" />
+    </g>
+  </g>
+  <g class="p" id="g74">
+    <g fill="#a371f7" opacity="0.5" id="g73">
+      <rect x="1128.1" y="38.799999" width="5" height="5" id="rect69" />
+      <rect x="1123.1" y="43.799999" width="5" height="5" id="rect70" />
+      <rect x="1128.1" y="43.799999" width="5" height="5" id="rect71" />
+      <rect x="1133.1" y="43.799999" width="5" height="5" id="rect72" />
+      <rect x="1128.1" y="48.799999" width="5" height="5" id="rect73" />
+    </g>
+  </g>
+  <g class="p" id="g76">
+    <g fill="#d2a8ff" opacity="0.25" id="g75">
+      <rect x="727.09998" y="152.39999" width="5" height="5" id="rect74" />
+    </g>
+  </g>
+  <g class="p" id="g80">
+    <g fill="#6e40c9" opacity="0.23" id="g79">
+      <rect x="248.3" y="125.5" width="4" height="4" id="rect76" />
+      <rect x="244.3" y="129.5" width="4" height="4" id="rect77" />
+      <rect x="252.3" y="129.5" width="4" height="4" id="rect78" />
+      <rect x="248.3" y="133.5" width="4" height="4" id="rect79" />
+    </g>
+  </g>
+  <g class="p" id="g82">
+    <g fill="#8957e5" opacity="0.34" id="g81">
+      <rect x="174.60001" y="108.5" width="3" height="3" id="rect80" />
+    </g>
+  </g>
+  <g class="p" id="g90">
+    <g fill="#e2c5ff" opacity="0.73" id="g89">
+      <rect x="564.29999" y="251.60001" width="5" height="5" id="rect82" />
+      <rect x="564.29999" y="256.60001" width="5" height="5" id="rect83" />
+      <rect x="554.29999" y="261.60001" width="5" height="5" id="rect84" />
+      <rect x="559.29999" y="261.60001" width="5" height="5" id="rect85" />
+      <rect x="569.29999" y="261.60001" width="5" height="5" id="rect86" />
+      <rect x="574.29999" y="261.60001" width="5" height="5" id="rect87" />
+      <rect x="564.29999" y="266.60001" width="5" height="5" id="rect88" />
+      <rect x="564.29999" y="271.60001" width="5" height="5" id="rect89" />
+    </g>
+  </g>
+  <g class="p" id="g92">
+    <g fill="#6e40c9" opacity="0.52" id="g91">
+      <rect x="995.09998" y="181.89999" width="3" height="3" id="rect90" />
+    </g>
+  </g>
+  <g class="p" id="g94">
+    <g fill="#d2a8ff" opacity="0.23" id="g93">
+      <rect x="679.90002" y="96.800003" width="4" height="4" id="rect92" />
+    </g>
+  </g>
+  <g class="p" id="g96">
+    <g fill="#6e40c9" opacity="0.62" id="g95">
+      <rect x="293.89999" y="52.299999" width="3" height="3" id="rect94" />
+    </g>
+  </g>
+  <g class="p" id="g98">
+    <g fill="#a371f7" opacity="0.5" id="g97">
+      <rect x="1129.3" y="196.89999" width="5" height="5" id="rect96" />
+    </g>
+  </g>
+  <g class="p" id="g103">
+    <g fill="#6e40c9" opacity="0.77" id="g102">
+      <rect x="59" y="67.699997" width="6" height="6" id="rect98" />
+      <rect x="53" y="73.699997" width="6" height="6" id="rect99" />
+      <rect x="59" y="73.699997" width="6" height="6" id="rect100" />
+      <rect x="65" y="73.699997" width="6" height="6" id="rect101" />
+      <rect x="59" y="79.699997" width="6" height="6" id="rect102" />
+    </g>
+  </g>
+  <g class="p" id="g108">
+    <g fill="#e2c5ff" opacity="0.4" id="g107">
+      <rect x="202.7" y="237.5" width="4" height="4" id="rect103" />
+      <rect x="198.7" y="241.5" width="4" height="4" id="rect104" />
+      <rect x="202.7" y="241.5" width="4" height="4" id="rect105" />
+      <rect x="206.7" y="241.5" width="4" height="4" id="rect106" />
+      <rect x="202.7" y="245.5" width="4" height="4" id="rect107" />
+    </g>
+  </g>
+  <g class="p" id="g112">
+    <g fill="#6e40c9" opacity="0.74" id="g111">
+      <rect x="739.59998" y="253.89999" width="6" height="6" id="rect108" />
+      <rect x="745.59998" y="253.89999" width="6" height="6" id="rect109" />
+      <rect x="739.59998" y="259.89999" width="6" height="6" id="rect110" />
+      <rect x="745.59998" y="259.89999" width="6" height="6" id="rect111" />
+    </g>
+  </g>
+  <g class="p" id="g117">
+    <g fill="#e2c5ff" opacity="0.48" id="g116">
+      <rect x="855.90002" y="230.8" width="3" height="3" id="rect112" />
+      <rect x="852.90002" y="233.8" width="3" height="3" id="rect113" />
+      <rect x="855.90002" y="233.8" width="3" height="3" id="rect114" />
+      <rect x="858.90002" y="233.8" width="3" height="3" id="rect115" />
+      <rect x="855.90002" y="236.8" width="3" height="3" id="rect116" />
+    </g>
+  </g>
+  <g class="p" id="g119">
+    <g fill="#a371f7" opacity="0.56" id="g118">
+      <rect x="641.40002" y="226.39999" width="3" height="3" id="rect117" />
+    </g>
+  </g>
+  <g class="p" id="g121">
+    <g fill="#a371f7" opacity="0.24" id="g120">
+      <rect x="507.29999" y="88.300003" width="3" height="3" id="rect119" />
+    </g>
+  </g>
+  <g class="p" id="g123">
+    <g fill="#6e40c9" opacity="0.89" id="g122">
+      <rect x="931" y="50.700001" width="6" height="6" id="rect121" />
+    </g>
+  </g>
+  <g class="p" id="g127">
+    <g fill="#e2c5ff" opacity="0.8" id="g126">
+      <rect x="1115.6" y="143.5" width="3" height="3" id="rect123" />
+      <rect x="1112.6" y="146.5" width="3" height="3" id="rect124" />
+      <rect x="1118.6" y="146.5" width="3" height="3" id="rect125" />
+      <rect x="1115.6" y="149.5" width="3" height="3" id="rect126" />
+    </g>
+  </g>
+  <g class="p" id="g131">
+    <g fill="#d2a8ff" opacity="0.53" id="g130">
+      <rect x="460.20001" y="236.5" width="4" height="4" id="rect127" />
+      <rect x="456.20001" y="240.5" width="4" height="4" id="rect128" />
+      <rect x="464.20001" y="240.5" width="4" height="4" id="rect129" />
+      <rect x="460.20001" y="244.5" width="4" height="4" id="rect130" />
+    </g>
+  </g>
+  <g class="p" id="g135">
+    <g fill="#e2c5ff" opacity="0.35" id="g134">
+      <rect x="678.70001" y="63.900002" width="6" height="6" id="rect131" />
+      <rect x="684.70001" y="63.900002" width="6" height="6" id="rect132" />
+      <rect x="678.70001" y="69.900002" width="6" height="6" id="rect133" />
+      <rect x="684.70001" y="69.900002" width="6" height="6" id="rect134" />
+    </g>
+  </g>
+  <g class="p" id="g139">
+    <g fill="#d2a8ff" opacity="0.17" id="g138">
+      <rect x="613.59998" y="118.4" width="5" height="5" id="rect135" />
+      <rect x="618.59998" y="118.4" width="5" height="5" id="rect136" />
+      <rect x="613.59998" y="123.4" width="5" height="5" id="rect137" />
+      <rect x="618.59998" y="123.4" width="5" height="5" id="rect138" />
+    </g>
+  </g>
+  <g class="p" id="g143">
+    <g fill="#e2c5ff" opacity="0.5" id="g142">
+      <rect x="498" y="266.39999" width="4" height="4" id="rect139" />
+      <rect x="494" y="270.39999" width="4" height="4" id="rect140" />
+      <rect x="502" y="270.39999" width="4" height="4" id="rect141" />
+      <rect x="498" y="274.39999" width="4" height="4" id="rect142" />
+    </g>
+  </g>
+  <g class="p" id="g147">
+    <g fill="#e2c5ff" opacity="0.42" id="g146">
+      <rect x="962.20001" y="253.3" width="4" height="4" id="rect143" />
+      <rect x="966.20001" y="253.3" width="4" height="4" id="rect144" />
+      <rect x="962.20001" y="257.29999" width="4" height="4" id="rect145" />
+      <rect x="966.20001" y="257.29999" width="4" height="4" id="rect146" />
+    </g>
+  </g>
+  <g class="p" id="g149">
+    <g fill="#a371f7" opacity="0.44" id="g148">
+      <rect x="168.2" y="222.8" width="4" height="4" id="rect147" />
+    </g>
+  </g>
+  <g class="p" id="g151">
+    <g fill="#6e40c9" opacity="0.42" id="g150">
+      <rect x="429.20001" y="179.10001" width="6" height="6" id="rect149" />
+    </g>
+  </g>
+  <g class="p" id="g153">
+    <g fill="#6e40c9" opacity="0.85" id="g152">
+      <rect x="831.09998" y="249" width="5" height="5" id="rect151" />
+    </g>
+  </g>
+  <g class="p" id="g161">
+    <g fill="#8957e5" opacity="0.9" id="g160">
+      <rect x="1005.5" y="169.89999" width="4" height="4" id="rect153" />
+      <rect x="1005.5" y="173.89999" width="4" height="4" id="rect154" />
+      <rect x="997.5" y="177.89999" width="4" height="4" id="rect155" />
+      <rect x="1001.5" y="177.89999" width="4" height="4" id="rect156" />
+      <rect x="1009.5" y="177.89999" width="4" height="4" id="rect157" />
+      <rect x="1013.5" y="177.89999" width="4" height="4" id="rect158" />
+      <rect x="1005.5" y="181.89999" width="4" height="4" id="rect159" />
+      <rect x="1005.5" y="185.89999" width="4" height="4" id="rect160" />
+    </g>
+  </g>
+  <g class="p" id="g163">
+    <g fill="#d2a8ff" opacity="0.88" id="g162">
+      <rect x="383.39999" y="261.29999" width="4" height="4" id="rect161" />
+    </g>
+  </g>
+  <g class="p" id="g167">
+    <g fill="#d2a8ff" opacity="0.68" id="g166">
+      <rect x="117.2" y="115" width="5" height="5" id="rect163" />
+      <rect x="122.2" y="115" width="5" height="5" id="rect164" />
+      <rect x="117.2" y="120" width="5" height="5" id="rect165" />
+      <rect x="122.2" y="120" width="5" height="5" id="rect166" />
+    </g>
+  </g>
+  <g class="p" id="g171">
+    <g fill="#8957e5" opacity="0.9" id="g170">
+      <rect x="942.70001" y="37.700001" width="4" height="4" id="rect167" />
+      <rect x="946.70001" y="37.700001" width="4" height="4" id="rect168" />
+      <rect x="942.70001" y="41.700001" width="4" height="4" id="rect169" />
+      <rect x="946.70001" y="41.700001" width="4" height="4" id="rect170" />
+    </g>
+  </g>
+  <g class="p" id="g173">
+    <g fill="#6e40c9" opacity="0.81" id="g172">
+      <rect x="237.7" y="33.400002" width="3" height="3" id="rect171" />
+    </g>
+  </g>
+  <g class="p" id="g175">
+    <g fill="#a371f7" opacity="0.94" id="g174">
+      <rect x="188" y="63.5" width="4" height="4" id="rect173" />
+    </g>
+  </g>
+  <g class="p" id="g177">
+    <g fill="#6e40c9" opacity="0.63" id="g176">
+      <rect x="807.40002" y="34.299999" width="5" height="5" id="rect175" />
+    </g>
+  </g>
+  <g class="p" id="g182">
+    <g fill="#a371f7" opacity="0.66" id="g181">
+      <rect x="447.89999" y="258.60001" width="3" height="3" id="rect177" />
+      <rect x="444.89999" y="261.60001" width="3" height="3" id="rect178" />
+      <rect x="447.89999" y="261.60001" width="3" height="3" id="rect179" />
+      <rect x="450.89999" y="261.60001" width="3" height="3" id="rect180" />
+      <rect x="447.89999" y="264.60001" width="3" height="3" id="rect181" />
+    </g>
+  </g>
+  <g class="p" id="g186">
+    <g fill="#d2a8ff" opacity="0.69" id="g185">
+      <rect x="994.09998" y="243.2" width="5" height="5" id="rect182" />
+      <rect x="989.09998" y="248.2" width="5" height="5" id="rect183" />
+      <rect x="999.09998" y="248.2" width="5" height="5" id="rect184" />
+      <rect x="994.09998" y="253.2" width="5" height="5" id="rect185" />
+    </g>
+  </g>
+  <g class="p" id="g191">
+    <g fill="#e2c5ff" opacity="0.31" id="g190">
+      <rect x="951.59998" y="79.199997" width="4" height="4" id="rect186" />
+      <rect x="947.59998" y="83.199997" width="4" height="4" id="rect187" />
+      <rect x="951.59998" y="83.199997" width="4" height="4" id="rect188" />
+      <rect x="955.59998" y="83.199997" width="4" height="4" id="rect189" />
+      <rect x="951.59998" y="87.199997" width="4" height="4" id="rect190" />
+    </g>
+  </g>
+  <g class="p" id="g193">
+    <g fill="#a371f7" opacity="0.53" id="g192">
+      <rect x="228.60001" y="69.400002" width="4" height="4" id="rect191" />
+    </g>
+  </g>
+  <g class="p" id="g195">
+    <g fill="#e2c5ff" opacity="0.55" id="g194">
+      <rect x="758.90002" y="181.2" width="4" height="4" id="rect193" />
+    </g>
+  </g>
+  <g class="p" id="g200">
+    <g fill="#6e40c9" opacity="0.81" id="g199">
+      <rect x="470.39999" y="279.5" width="3" height="3" id="rect195" />
+      <rect x="467.39999" y="282.5" width="3" height="3" id="rect196" />
+      <rect x="470.39999" y="282.5" width="3" height="3" id="rect197" />
+      <rect x="473.39999" y="282.5" width="3" height="3" id="rect198" />
+      <rect x="470.39999" y="285.5" width="3" height="3" id="rect199" />
+    </g>
+  </g>
+  <g class="p" id="g204">
+    <g fill="#8957e5" opacity="0.51" id="g203">
+      <rect x="75.5" y="65.400002" width="3" height="3" id="rect200" />
+      <rect x="78.5" y="65.400002" width="3" height="3" id="rect201" />
+      <rect x="75.5" y="68.400002" width="3" height="3" id="rect202" />
+      <rect x="78.5" y="68.400002" width="3" height="3" id="rect203" />
+    </g>
+  </g>
+  <g class="p" id="g208">
+    <g fill="#a371f7" opacity="0.73" id="g207">
+      <rect x="606.09998" y="272.20001" width="3" height="3" id="rect204" />
+      <rect x="609.09998" y="272.20001" width="3" height="3" id="rect205" />
+      <rect x="606.09998" y="275.20001" width="3" height="3" id="rect206" />
+      <rect x="609.09998" y="275.20001" width="3" height="3" id="rect207" />
+    </g>
+  </g>
+  <g class="p" id="g212">
+    <g fill="#d2a8ff" opacity="0.63" id="g211">
+      <rect x="1125.7" y="112.1" width="5" height="5" id="rect208" />
+      <rect x="1120.7" y="117.1" width="5" height="5" id="rect209" />
+      <rect x="1130.7" y="117.1" width="5" height="5" id="rect210" />
+      <rect x="1125.7" y="122.1" width="5" height="5" id="rect211" />
+    </g>
+  </g>
+  <g class="p" id="g217">
+    <g fill="#d2a8ff" opacity="0.36" id="g216">
+      <rect x="1096.7" y="189.3" width="3" height="3" id="rect212" />
+      <rect x="1093.7" y="192.3" width="3" height="3" id="rect213" />
+      <rect x="1096.7" y="192.3" width="3" height="3" id="rect214" />
+      <rect x="1099.7" y="192.3" width="3" height="3" id="rect215" />
+      <rect x="1096.7" y="195.3" width="3" height="3" id="rect216" />
+    </g>
+  </g>
+  <g class="p" id="g219">
+    <g fill="#d2a8ff" opacity="0.2" id="g218">
+      <rect x="856.29999" y="99.099998" width="5" height="5" id="rect217" />
+    </g>
+  </g>
+  <g class="p" id="g221">
+    <g fill="#a371f7" opacity="0.71" id="g220">
+      <rect x="957.79999" y="257.70001" width="4" height="4" id="rect219" />
+    </g>
+  </g>
+  <g class="p" id="g223">
+    <g fill="#e2c5ff" opacity="0.42" id="g222">
+      <rect x="154.8" y="244.8" width="4" height="4" id="rect221" />
+    </g>
+  </g>
+  <g class="p" id="g225">
+    <g fill="#d2a8ff" opacity="0.3" id="g224">
+      <rect x="440.29999" y="213.39999" width="4" height="4" id="rect223" />
+    </g>
+  </g>
+  <g class="p" id="g227">
+    <g fill="#6e40c9" opacity="0.29" id="g226">
+      <rect x="375" y="149" width="6" height="6" id="rect225" />
+    </g>
+  </g>
+  <g class="p" id="g231">
+    <g fill="#a371f7" opacity="0.33" id="g230">
+      <rect x="339.20001" y="76.199997" width="4" height="4" id="rect227" />
+      <rect x="343.20001" y="76.199997" width="4" height="4" id="rect228" />
+      <rect x="339.20001" y="80.199997" width="4" height="4" id="rect229" />
+      <rect x="343.20001" y="80.199997" width="4" height="4" id="rect230" />
+    </g>
+  </g>
+  <g class="p" id="g233">
+    <g fill="#a371f7" opacity="0.67" id="g232">
+      <rect x="319" y="21.200001" width="4" height="4" id="rect231" />
+    </g>
+  </g>
+  <g class="p" id="g237">
+    <g fill="#d2a8ff" opacity="0.64" id="g236">
+      <rect x="204.10001" y="71.400002" width="5" height="5" id="rect233" />
+      <rect x="199.10001" y="76.400002" width="5" height="5" id="rect234" />
+      <rect x="209.10001" y="76.400002" width="5" height="5" id="rect235" />
+      <rect x="204.10001" y="81.400002" width="5" height="5" id="rect236" />
+    </g>
+  </g>
+  <g class="p" id="g245">
+    <g fill="#6e40c9" opacity="0.84" id="g244">
+      <rect x="172.2" y="236.60001" width="5" height="5" id="rect237" />
+      <rect x="172.2" y="241.60001" width="5" height="5" id="rect238" />
+      <rect x="162.2" y="246.60001" width="5" height="5" id="rect239" />
+      <rect x="167.2" y="246.60001" width="5" height="5" id="rect240" />
+      <rect x="177.2" y="246.60001" width="5" height="5" id="rect241" />
+      <rect x="182.2" y="246.60001" width="5" height="5" id="rect242" />
+      <rect x="172.2" y="251.60001" width="5" height="5" id="rect243" />
+      <rect x="172.2" y="256.60001" width="5" height="5" id="rect244" />
+    </g>
+  </g>
+  <g class="p" id="g253">
+    <g fill="#6e40c9" opacity="0.55" id="g252">
+      <rect x="191.8" y="42.099998" width="6" height="6" id="rect245" />
+      <rect x="191.8" y="48.099998" width="6" height="6" id="rect246" />
+      <rect x="179.8" y="54.099998" width="6" height="6" id="rect247" />
+      <rect x="185.8" y="54.099998" width="6" height="6" id="rect248" />
+      <rect x="197.8" y="54.099998" width="6" height="6" id="rect249" />
+      <rect x="203.8" y="54.099998" width="6" height="6" id="rect250" />
+      <rect x="191.8" y="60.099998" width="6" height="6" id="rect251" />
+      <rect x="191.8" y="66.099998" width="6" height="6" id="rect252" />
+    </g>
+  </g>
+  <g class="p" id="g257">
+    <g fill="#d2a8ff" opacity="0.17" id="g256">
+      <rect x="518.09998" y="165.2" width="3" height="3" id="rect253" />
+      <rect x="521.09998" y="165.2" width="3" height="3" id="rect254" />
+      <rect x="518.09998" y="168.2" width="3" height="3" id="rect255" />
+      <rect x="521.09998" y="168.2" width="3" height="3" id="rect256" />
+    </g>
+  </g>
+  <g class="p" id="g259">
+    <g fill="#8957e5" opacity="0.19" id="g258">
+      <rect x="824.29999" y="146.60001" width="4" height="4" id="rect257" />
+    </g>
+  </g>
+  <g class="p" id="g263">
+    <g fill="#8957e5" opacity="0.24" id="g262">
+      <rect x="840.79999" y="162.60001" width="4" height="4" id="rect259" />
+      <rect x="836.79999" y="166.60001" width="4" height="4" id="rect260" />
+      <rect x="844.79999" y="166.60001" width="4" height="4" id="rect261" />
+      <rect x="840.79999" y="170.60001" width="4" height="4" id="rect262" />
+    </g>
+  </g>
+  <g class="p" id="g267">
+    <g fill="#8957e5" opacity="0.57" id="g266">
+      <rect x="1139.6" y="208.60001" width="3" height="3" id="rect263" />
+      <rect x="1142.6" y="208.60001" width="3" height="3" id="rect264" />
+      <rect x="1139.6" y="211.60001" width="3" height="3" id="rect265" />
+      <rect x="1142.6" y="211.60001" width="3" height="3" id="rect266" />
+    </g>
+  </g>
+  <g class="p" id="g272">
+    <g fill="#6e40c9" opacity="0.83" id="g271">
+      <rect x="696.40002" y="223.39999" width="4" height="4" id="rect267" />
+      <rect x="692.40002" y="227.39999" width="4" height="4" id="rect268" />
+      <rect x="696.40002" y="227.39999" width="4" height="4" id="rect269" />
+      <rect x="700.40002" y="227.39999" width="4" height="4" id="rect270" />
+      <rect x="696.40002" y="231.39999" width="4" height="4" id="rect271" />
+    </g>
+  </g>
+  <g class="p" id="g276">
+    <g fill="#d2a8ff" opacity="0.84" id="g275">
+      <rect x="221.7" y="36.099998" width="4" height="4" id="rect272" />
+      <rect x="225.7" y="36.099998" width="4" height="4" id="rect273" />
+      <rect x="221.7" y="40.099998" width="4" height="4" id="rect274" />
+      <rect x="225.7" y="40.099998" width="4" height="4" id="rect275" />
+    </g>
+  </g>
+  <g class="p" id="g281">
+    <g fill="#6e40c9" opacity="0.39" id="g280">
+      <rect x="675.79999" y="267.5" width="5" height="5" id="rect276" />
+      <rect x="670.79999" y="272.5" width="5" height="5" id="rect277" />
+      <rect x="675.79999" y="272.5" width="5" height="5" id="rect278" />
+      <rect x="680.79999" y="272.5" width="5" height="5" id="rect279" />
+      <rect x="675.79999" y="277.5" width="5" height="5" id="rect280" />
+    </g>
+  </g>
+  <g class="p" id="g286">
+    <g fill="#e2c5ff" opacity="0.8" id="g285">
+      <rect x="382.5" y="18.5" width="3" height="3" id="rect281" />
+      <rect x="379.5" y="21.5" width="3" height="3" id="rect282" />
+      <rect x="382.5" y="21.5" width="3" height="3" id="rect283" />
+      <rect x="385.5" y="21.5" width="3" height="3" id="rect284" />
+      <rect x="382.5" y="24.5" width="3" height="3" id="rect285" />
+    </g>
+  </g>
+  <g class="p" id="g290">
+    <g fill="#8957e5" opacity="0.31" id="g289">
+      <rect x="903.79999" y="151.8" width="4" height="4" id="rect286" />
+      <rect x="907.79999" y="151.8" width="4" height="4" id="rect287" />
+      <rect x="903.79999" y="155.8" width="4" height="4" id="rect288" />
+      <rect x="907.79999" y="155.8" width="4" height="4" id="rect289" />
+    </g>
+  </g>
+  <g class="p" id="g298">
+    <g fill="#e2c5ff" opacity="0.86" id="g297">
+      <rect x="1079.4" y="116" width="4" height="4" id="rect290" />
+      <rect x="1079.4" y="120" width="4" height="4" id="rect291" />
+      <rect x="1071.4" y="124" width="4" height="4" id="rect292" />
+      <rect x="1075.4" y="124" width="4" height="4" id="rect293" />
+      <rect x="1083.4" y="124" width="4" height="4" id="rect294" />
+      <rect x="1087.4" y="124" width="4" height="4" id="rect295" />
+      <rect x="1079.4" y="128" width="4" height="4" id="rect296" />
+      <rect x="1079.4" y="132" width="4" height="4" id="rect297" />
+    </g>
+  </g>
+  <g class="p" id="g302">
+    <g fill="#e2c5ff" opacity="0.83" id="g301">
+      <rect x="1128" y="184.60001" width="3" height="3" id="rect298" />
+      <rect x="1131" y="184.60001" width="3" height="3" id="rect299" />
+      <rect x="1128" y="187.60001" width="3" height="3" id="rect300" />
+      <rect x="1131" y="187.60001" width="3" height="3" id="rect301" />
+    </g>
+  </g>
+  <g class="p" id="g307">
+    <g fill="#e2c5ff" opacity="0.54" id="g306">
+      <rect x="303" y="53.5" width="4" height="4" id="rect302" />
+      <rect x="299" y="57.5" width="4" height="4" id="rect303" />
+      <rect x="303" y="57.5" width="4" height="4" id="rect304" />
+      <rect x="307" y="57.5" width="4" height="4" id="rect305" />
+      <rect x="303" y="61.5" width="4" height="4" id="rect306" />
+    </g>
+  </g>
+  <g class="p" id="g309">
+    <g fill="#d2a8ff" opacity="0.53" id="g308">
+      <rect x="1143.4" y="30.4" width="3" height="3" id="rect307" />
+    </g>
+  </g>
+  <g class="p" id="g314">
+    <g fill="#d2a8ff" opacity="0.54" id="g313">
+      <rect x="90.800003" y="134.39999" width="3" height="3" id="rect309" />
+      <rect x="87.800003" y="137.39999" width="3" height="3" id="rect310" />
+      <rect x="90.800003" y="137.39999" width="3" height="3" id="rect311" />
+      <rect x="93.800003" y="137.39999" width="3" height="3" id="rect312" />
+      <rect x="90.800003" y="140.39999" width="3" height="3" id="rect313" />
+    </g>
+  </g>
+  <g filter="url(#blur)" opacity="0.6" id="g488">
+    <g fill="#a371f7" shape-rendering="crispEdges" id="g487">
+      <path d="M162.0 150.0H188.0V124.0H162.0ZM158.0 164.0V154.0H148.0V120.0H158.0V110.0H192.0V120.0H202.0V154.0H192.0V164.0ZM222.0 150.0H248.0V124.0H232.0V134.0H222.0ZM208.0 164.0V90.0H222.0V120.0H228.0V110.0H252.0V120.0H262.0V154.0H252.0V164.0ZM268.0 164.0V150.0H308.0V144.0H278.0V134.0H268.0V120.0H278.0V110.0H322.0V124.0H282.0V130.0H312.0V140.0H322.0V154.0H312.0V164.0ZM343.0 104.0V90.0H357.0V104.0ZM353.0 164.0V154.0H343.0V124.0H333.0V110.0H357.0V150.0H377.0V164.0ZM402.0 150.0H428.0V134.0H418.0V124.0H402.0ZM398.0 164.0V154.0H388.0V120.0H398.0V110.0H422.0V120.0H428.0V90.0H442.0V164.0ZM463.0 104.0V90.0H477.0V104.0ZM473.0 164.0V154.0H463.0V124.0H453.0V110.0H477.0V150.0H497.0V164.0ZM522.0 150.0H548.0V144.0H522.0ZM518.0 164.0V154.0H508.0V140.0H518.0V130.0H548.0V124.0H518.0V110.0H552.0V120.0H562.0V164.0ZM568.0 164.0V110.0H612.0V120.0H622.0V164.0H608.0V124.0H582.0V164.0ZM628.0 134.0V120.0H682.0V134.0ZM688.0 164.0V150.0H728.0V144.0H698.0V134.0H688.0V120.0H698.0V110.0H742.0V124.0H702.0V130.0H732.0V140.0H742.0V154.0H732.0V164.0ZM762.0 130.0H788.0V124.0H762.0ZM758.0 164.0V154.0H748.0V120.0H758.0V110.0H792.0V120.0H802.0V144.0H762.0V150.0H802.0V164.0ZM808.0 164.0V110.0H822.0V120.0H828.0V110.0H852.0V120.0H862.0V134.0H848.0V124.0H832.0V134.0H822.0V164.0ZM888.0 164.0V154.0H878.0V144.0H868.0V110.0H882.0V140.0H892.0V150.0H898.0V140.0H908.0V110.0H922.0V144.0H912.0V154.0H902.0V164.0ZM942.0 130.0H968.0V124.0H942.0ZM938.0 164.0V154.0H928.0V120.0H938.0V110.0H972.0V120.0H982.0V144.0H942.0V150.0H982.0V164.0ZM988.0 164.0V110.0H1002.0V120.0H1008.0V110.0H1032.0V120.0H1042.0V134.0H1028.0V124.0H1012.0V134.0H1002.0V164.0Z" fill="#a371f7" id="title-glow-outlined" aria-label="obsidian-server" /></g>
+  </g>
+  <g fill="#6e40c9" id="g661">
+    <path d="M167.0 155.0H193.0V129.0H167.0ZM163.0 169.0V159.0H153.0V125.0H163.0V115.0H197.0V125.0H207.0V159.0H197.0V169.0ZM227.0 155.0H253.0V129.0H237.0V139.0H227.0ZM213.0 169.0V95.0H227.0V125.0H233.0V115.0H257.0V125.0H267.0V159.0H257.0V169.0ZM273.0 169.0V155.0H313.0V149.0H283.0V139.0H273.0V125.0H283.0V115.0H327.0V129.0H287.0V135.0H317.0V145.0H327.0V159.0H317.0V169.0ZM348.0 109.0V95.0H362.0V109.0ZM358.0 169.0V159.0H348.0V129.0H338.0V115.0H362.0V155.0H382.0V169.0ZM407.0 155.0H433.0V139.0H423.0V129.0H407.0ZM403.0 169.0V159.0H393.0V125.0H403.0V115.0H427.0V125.0H433.0V95.0H447.0V169.0ZM468.0 109.0V95.0H482.0V109.0ZM478.0 169.0V159.0H468.0V129.0H458.0V115.0H482.0V155.0H502.0V169.0ZM527.0 155.0H553.0V149.0H527.0ZM523.0 169.0V159.0H513.0V145.0H523.0V135.0H553.0V129.0H523.0V115.0H557.0V125.0H567.0V169.0ZM573.0 169.0V115.0H617.0V125.0H627.0V169.0H613.0V129.0H587.0V169.0ZM633.0 139.0V125.0H687.0V139.0ZM693.0 169.0V155.0H733.0V149.0H703.0V139.0H693.0V125.0H703.0V115.0H747.0V129.0H707.0V135.0H737.0V145.0H747.0V159.0H737.0V169.0ZM767.0 135.0H793.0V129.0H767.0ZM763.0 169.0V159.0H753.0V125.0H763.0V115.0H797.0V125.0H807.0V149.0H767.0V155.0H807.0V169.0ZM813.0 169.0V115.0H827.0V125.0H833.0V115.0H857.0V125.0H867.0V139.0H853.0V129.0H837.0V139.0H827.0V169.0ZM893.0 169.0V159.0H883.0V149.0H873.0V115.0H887.0V145.0H897.0V155.0H903.0V145.0H913.0V115.0H927.0V149.0H917.0V159.0H907.0V169.0ZM947.0 135.0H973.0V129.0H947.0ZM943.0 169.0V159.0H933.0V125.0H943.0V115.0H977.0V125.0H987.0V149.0H947.0V155.0H987.0V169.0ZM993.0 169.0V115.0H1007.0V125.0H1013.0V115.0H1037.0V125.0H1047.0V139.0H1033.0V129.0H1017.0V139.0H1007.0V169.0Z" fill="#6e40c9" id="title-shadow-outlined" aria-label="obsidian-server" /></g>
+  <g fill="#f0f6fc" id="g835">
+    <path d="M162.0 150.0H188.0V124.0H162.0ZM158.0 164.0V154.0H148.0V120.0H158.0V110.0H192.0V120.0H202.0V154.0H192.0V164.0ZM222.0 150.0H248.0V124.0H232.0V134.0H222.0ZM208.0 164.0V90.0H222.0V120.0H228.0V110.0H252.0V120.0H262.0V154.0H252.0V164.0ZM268.0 164.0V150.0H308.0V144.0H278.0V134.0H268.0V120.0H278.0V110.0H322.0V124.0H282.0V130.0H312.0V140.0H322.0V154.0H312.0V164.0ZM343.0 104.0V90.0H357.0V104.0ZM353.0 164.0V154.0H343.0V124.0H333.0V110.0H357.0V150.0H377.0V164.0ZM402.0 150.0H428.0V134.0H418.0V124.0H402.0ZM398.0 164.0V154.0H388.0V120.0H398.0V110.0H422.0V120.0H428.0V90.0H442.0V164.0ZM463.0 104.0V90.0H477.0V104.0ZM473.0 164.0V154.0H463.0V124.0H453.0V110.0H477.0V150.0H497.0V164.0ZM522.0 150.0H548.0V144.0H522.0ZM518.0 164.0V154.0H508.0V140.0H518.0V130.0H548.0V124.0H518.0V110.0H552.0V120.0H562.0V164.0ZM568.0 164.0V110.0H612.0V120.0H622.0V164.0H608.0V124.0H582.0V164.0ZM628.0 134.0V120.0H682.0V134.0ZM688.0 164.0V150.0H728.0V144.0H698.0V134.0H688.0V120.0H698.0V110.0H742.0V124.0H702.0V130.0H732.0V140.0H742.0V154.0H732.0V164.0ZM762.0 130.0H788.0V124.0H762.0ZM758.0 164.0V154.0H748.0V120.0H758.0V110.0H792.0V120.0H802.0V144.0H762.0V150.0H802.0V164.0ZM808.0 164.0V110.0H822.0V120.0H828.0V110.0H852.0V120.0H862.0V134.0H848.0V124.0H832.0V134.0H822.0V164.0ZM888.0 164.0V154.0H878.0V144.0H868.0V110.0H882.0V140.0H892.0V150.0H898.0V140.0H908.0V110.0H922.0V144.0H912.0V154.0H902.0V164.0ZM942.0 130.0H968.0V124.0H942.0ZM938.0 164.0V154.0H928.0V120.0H938.0V110.0H972.0V120.0H982.0V144.0H942.0V150.0H982.0V164.0ZM988.0 164.0V110.0H1002.0V120.0H1008.0V110.0H1032.0V120.0H1042.0V134.0H1028.0V124.0H1012.0V134.0H1002.0V164.0Z" fill="#f0f6fc" id="title-outlined" aria-label="obsidian-server" /></g>
+  <path d="M188.4 209.6H193.6V206.4H191.6V204.4H188.4ZM187.6 212.4V210.4H185.6V203.6H187.6V201.6H192.4V203.6H193.6V197.6H196.4V212.4ZM200.6 200.4V197.6H203.4V200.4ZM202.6 212.4V210.4H200.6V204.4H198.6V201.6H203.4V209.6H207.4V212.4ZM209.6 212.4V209.6H217.6V208.4H211.6V206.4H209.6V203.6H211.6V201.6H220.4V204.4H212.4V205.6H218.4V207.6H220.4V210.4H218.4V212.4ZM226.6 212.4V210.4H224.6V204.4H222.6V201.6H224.6V197.6H227.4V201.6H229.4V204.4H227.4V209.6H231.4V212.4ZM233.6 212.4V201.6H236.4V203.6H237.6V201.6H242.4V203.6H244.4V206.4H241.6V204.4H238.4V206.4H236.4V212.4ZM248.4 209.6H253.6V204.4H248.4ZM247.6 212.4V210.4H245.6V203.6H247.6V201.6H254.4V203.6H256.4V210.4H254.4V212.4ZM262.6 212.4V210.4H260.6V200.4H258.6V197.6H263.4V209.6H267.4V212.4ZM272.4 205.6H277.6V204.4H272.4ZM271.6 212.4V210.4H269.6V203.6H271.6V201.6H278.4V203.6H280.4V208.4H272.4V209.6H280.4V212.4ZM281.6 212.4V209.6H289.6V208.4H283.6V206.4H281.6V203.6H283.6V201.6H292.4V204.4H284.4V205.6H290.4V207.6H292.4V210.4H290.4V212.4ZM293.6 212.4V209.6H301.6V208.4H295.6V206.4H293.6V203.6H295.6V201.6H304.4V204.4H296.4V205.6H302.4V207.6H304.4V210.4H302.4V212.4ZM321.6 206.4V203.6H324.4V206.4ZM341.6 212.4V201.6H344.4V203.6H345.6V201.6H350.4V203.6H352.4V206.4H349.6V204.4H346.4V206.4H344.4V212.4ZM356.4 209.6H361.6V204.4H356.4ZM355.6 212.4V210.4H353.6V203.6H355.6V201.6H362.4V203.6H364.4V210.4H362.4V212.4ZM368.4 209.6H373.6V204.4H368.4ZM367.6 212.4V210.4H365.6V203.6H367.6V201.6H374.4V203.6H376.4V210.4H374.4V212.4ZM382.6 212.4V210.4H380.6V204.4H378.6V201.6H380.6V197.6H383.4V201.6H385.4V204.4H383.4V209.6H387.4V212.4ZM394.6 212.4V210.4H392.6V200.4H390.6V197.6H395.4V209.6H399.4V212.4ZM404.4 205.6H409.6V204.4H404.4ZM403.6 212.4V210.4H401.6V203.6H403.6V201.6H410.4V203.6H412.4V208.4H404.4V209.6H412.4V212.4ZM413.6 212.4V209.6H421.6V208.4H415.6V206.4H413.6V203.6H415.6V201.6H424.4V204.4H416.4V205.6H422.4V207.6H424.4V210.4H422.4V212.4ZM425.6 212.4V209.6H433.6V208.4H427.6V206.4H425.6V203.6H427.6V201.6H436.4V204.4H428.4V205.6H434.4V207.6H436.4V210.4H434.4V212.4ZM453.6 206.4V203.6H456.4V206.4ZM476.4 209.6H481.6V206.4H479.6V204.4H476.4ZM475.6 212.4V210.4H473.6V203.6H475.6V201.6H480.4V203.6H481.6V197.6H484.4V212.4ZM485.6 212.4V201.6H488.4V203.6H489.6V201.6H494.4V203.6H496.4V206.4H493.6V204.4H490.4V206.4H488.4V212.4ZM500.4 209.6H505.6V204.4H500.4ZM499.6 212.4V210.4H497.6V203.6H499.6V201.6H506.4V203.6H508.4V210.4H506.4V212.4ZM512.4 207.6H517.6V204.4H514.4V206.4H512.4ZM509.6 214.4V201.6H512.4V203.6H513.6V201.6H518.4V203.6H520.4V208.4H518.4V210.4H512.4V214.4ZM521.6 206.4V203.6H532.4V206.4ZM536.6 200.4V197.6H539.4V200.4ZM538.6 212.4V210.4H536.6V204.4H534.6V201.6H539.4V209.6H543.4V212.4ZM545.6 212.4V201.6H554.4V203.6H556.4V212.4H553.6V204.4H548.4V212.4ZM569.6 212.4V201.6H572.4V203.6H573.6V201.6H578.4V203.6H580.4V206.4H577.6V204.4H574.4V206.4H572.4V212.4ZM584.4 205.6H589.6V204.4H584.4ZM583.6 212.4V210.4H581.6V203.6H583.6V201.6H590.4V203.6H592.4V208.4H584.4V209.6H592.4V212.4ZM596.4 207.6H601.6V204.4H598.4V206.4H596.4ZM593.6 214.4V201.6H596.4V203.6H597.6V201.6H602.4V203.6H604.4V208.4H602.4V210.4H596.4V214.4ZM610.6 212.4V210.4H608.6V200.4H606.6V197.6H611.4V209.6H615.4V212.4ZM620.4 209.6H625.6V208.4H620.4ZM619.6 212.4V210.4H617.6V207.6H619.6V205.6H625.6V204.4H619.6V201.6H626.4V203.6H628.4V212.4ZM631.6 212.4V210.4H629.6V203.6H631.6V201.6H638.4V203.6H640.4V206.4H637.6V204.4H632.4V209.6H637.6V207.6H640.4V210.4H638.4V212.4ZM644.4 205.6H649.6V204.4H644.4ZM643.6 212.4V210.4H641.6V203.6H643.6V201.6H650.4V203.6H652.4V208.4H644.4V209.6H652.4V212.4ZM653.6 212.4V201.6H658.4V203.6H659.6V201.6H662.4V203.6H664.4V212.4H661.6V204.4H660.4V208.4H657.6V204.4H656.4V212.4ZM668.4 205.6H673.6V204.4H668.4ZM667.6 212.4V210.4H665.6V203.6H667.6V201.6H674.4V203.6H676.4V208.4H668.4V209.6H676.4V212.4ZM677.6 212.4V201.6H686.4V203.6H688.4V212.4H685.6V204.4H680.4V212.4ZM694.6 212.4V210.4H692.6V204.4H690.6V201.6H692.6V197.6H695.4V201.6H697.4V204.4H695.4V209.6H699.4V212.4ZM716.6 212.4V204.4H714.6V201.6H716.6V199.6H718.6V197.6H723.4V200.4H719.4V201.6H723.4V204.4H719.4V212.4ZM728.4 209.6H733.6V204.4H728.4ZM727.6 212.4V210.4H725.6V203.6H727.6V201.6H734.4V203.6H736.4V210.4H734.4V212.4ZM737.6 212.4V201.6H740.4V203.6H741.6V201.6H746.4V203.6H748.4V206.4H745.6V204.4H742.4V206.4H740.4V212.4ZM764.6 200.4V197.6H767.4V200.4ZM766.6 212.4V210.4H764.6V204.4H762.6V201.6H767.4V209.6H771.4V212.4ZM778.6 212.4V210.4H776.6V204.4H774.6V201.6H776.6V197.6H779.4V201.6H781.4V204.4H779.4V209.6H783.4V212.4ZM785.6 212.4V209.6H787.6V207.6H789.6V205.6H791.6V204.4H785.6V201.6H796.4V204.4H794.4V206.4H792.4V208.4H790.4V209.6H796.4V212.4ZM800.4 207.6H805.6V204.4H800.4ZM797.6 214.4V211.6H805.6V210.4H799.6V208.4H797.6V203.6H799.6V201.6H808.4V212.4H806.4V214.4ZM809.6 212.4V209.6H811.6V205.6H813.6V203.6H815.6V199.6H817.6V197.6H820.4V200.4H818.4V204.4H816.4V206.4H814.4V210.4H812.4V212.4ZM821.6 212.4V201.6H826.4V203.6H827.6V201.6H830.4V203.6H832.4V212.4H829.6V204.4H828.4V208.4H825.6V204.4H824.4V212.4ZM836.6 200.4V197.6H839.4V200.4ZM838.6 212.4V210.4H836.6V204.4H834.6V201.6H839.4V209.6H843.4V212.4ZM845.6 212.4V201.6H854.4V203.6H856.4V212.4H853.6V204.4H848.4V212.4ZM860.4 205.6H865.6V204.4H860.4ZM859.6 212.4V210.4H857.6V203.6H859.6V201.6H866.4V203.6H868.4V208.4H860.4V209.6H868.4V212.4ZM871.6 212.4V210.4H869.6V203.6H871.6V201.6H878.4V203.6H880.4V206.4H877.6V204.4H872.4V209.6H877.6V207.6H880.4V210.4H878.4V212.4ZM881.6 212.4V201.6H884.4V203.6H885.6V201.6H890.4V203.6H892.4V206.4H889.6V204.4H886.4V206.4H884.4V212.4ZM896.4 209.6H901.6V208.4H896.4ZM895.6 212.4V210.4H893.6V207.6H895.6V205.6H901.6V204.4H895.6V201.6H902.4V203.6H904.4V212.4ZM908.6 212.4V204.4H906.6V201.6H908.6V199.6H910.6V197.6H915.4V200.4H911.4V201.6H915.4V204.4H911.4V212.4ZM922.6 212.4V210.4H920.6V204.4H918.6V201.6H920.6V197.6H923.4V201.6H925.4V204.4H923.4V209.6H927.4V212.4ZM929.6 206.4V203.6H940.4V206.4ZM941.6 212.4V209.6H949.6V208.4H943.6V206.4H941.6V203.6H943.6V201.6H952.4V204.4H944.4V205.6H950.4V207.6H952.4V210.4H950.4V212.4ZM956.4 205.6H961.6V204.4H956.4ZM955.6 212.4V210.4H953.6V203.6H955.6V201.6H962.4V203.6H964.4V208.4H956.4V209.6H964.4V212.4ZM965.6 212.4V201.6H968.4V203.6H969.6V201.6H974.4V203.6H976.4V206.4H973.6V204.4H970.4V206.4H968.4V212.4ZM981.6 212.4V210.4H979.6V208.4H977.6V201.6H980.4V207.6H982.4V209.6H983.6V207.6H985.6V201.6H988.4V208.4H986.4V210.4H984.4V212.4ZM992.4 205.6H997.6V204.4H992.4ZM991.6 212.4V210.4H989.6V203.6H991.6V201.6H998.4V203.6H1000.4V208.4H992.4V209.6H1000.4V212.4ZM1001.6 212.4V201.6H1004.4V203.6H1005.6V201.6H1010.4V203.6H1012.4V206.4H1009.6V204.4H1006.4V206.4H1004.4V212.4Z" fill="#c9d1d9" id="tagline-outlined" aria-label="distroless · rootless · drop-in replacement for itzg/minecraft-server" /></svg>
